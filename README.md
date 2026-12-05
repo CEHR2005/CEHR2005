@@ -11,7 +11,6 @@ My work spans TypeScript/JavaScript and Python, with React, Node.js, FastAPI, Po
 | Project | What to explore |
 | --- | --- |
 | [GCS-TS](https://github.com/CEHR2005/GCS-TS) | A TypeScript engine for GCS v5 documents: fixed-point arithmetic, typed trait projections and point calculations, checked against pinned Go reference implementations. Docker-based verification and CI. |
-| [Yellka](https://github.com/CEHR2005/python-yellka) | A SQLite-backed task and reward tracker with a Python CLI, Discord integration, FastAPI endpoints and a React/TypeScript interface. Includes tests for its domain rules and API. |
 | [Movie Rating Application](https://github.com/CEHR2005/S2BUL_24) | An academic full-stack project using React/TypeScript, FastAPI, SQLAlchemy and PostgreSQL, with authentication, reviews, ratings and statistics. |
 | [Tower of Hanoi](https://github.com/CEHR2005/Tower_of_Hanoi) | A C++20 algorithm study with four streaming implementations, independent correctness checks, a CLI and recorded benchmarks. |
 
